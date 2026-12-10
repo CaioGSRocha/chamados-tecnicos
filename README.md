@@ -48,7 +48,7 @@ Senha de todos: `senai123`
 
 ## Demanda 01 — Mapa da arquitetura
 
-**Responsável:** _escreva seu nome aqui_
+**Responsável:** Caio Gabriel Da Silva Rocha
 
 ### 1. Apps do projeto
 
@@ -56,20 +56,24 @@ Senha de todos: `senai123`
 |---|---|
 | `empresa` | |
 | `contas` | |
-| `chamados` | |
+| `chamados` | Onde se encontra todas as configurações e rotas do aplicativo Chamados |
 
 ### 2. Caminho de cada página
 
 | Página (URL) | Arquivo de URLs | Função na view | Model(s) usados | Template |
 |---|---|---|---|---|
-| `/chamados/` | | | | |
-| `/chamados/novo/` | | | | |
-| `/` (painel) | | | | |
-| `/chamados/<id>/` | | | | |
+| `/chamados/` | chamados/urls.py | lista_chamados | Chamado | templates/chamados/lista.html |
+| `/chamados/novo/` | chamados/urls.py | novo_chamado | ChamadoForm | templates/chamados/form.html |
+| `/` (painel) | chamados/urls.py | painel | Chamado | templates/chamados/painel.html |
+| `/chamados/<id>/` | chamados/urls.py | detalhe_chamado | Chamado | templates/chamados/detalhe.html |
 
 ### 3. Perguntas
 
 1. Qual arquivo diz ao Django que as apps `empresa`, `contas` e `chamados` fazem parte do projeto?
+    config/setings.py
 2. Por que o model `Chamado` tem dois campos ligados ao model `User` (`solicitante` e `tecnico`)?
+    por que eles tem niveis diferentes de acesso
 3. Em qual arquivo fica o cabeçalho azul que aparece em todas as páginas?
+    config/base.html
 4. Você percebeu algo estranho no sistema enquanto navegava? Anote aqui (vamos usar na próxima aula).
+    NÃO
