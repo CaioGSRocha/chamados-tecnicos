@@ -3,7 +3,7 @@ name: Problema encontrado
 about: Registrar um defeito ou um problema de qualidade de sistema
 title: ''
 labels: ''
-assignees:''
+assignees: ''
 ---
 
 ## Descrição
